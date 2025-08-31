@@ -4,7 +4,7 @@
 
 ## Models
 * [CardModel](https://github.com/johnisahamster/solitaire-engine/wiki/CardModel)
-* [DeckModel])(https://github.com/johnisahamster/solitaire-engine/wiki/DeckModel)
+* [DeckModel](https://github.com/johnisahamster/solitaire-engine/wiki/DeckModel)
 
 ## Components
 * Card
