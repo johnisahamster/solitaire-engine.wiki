@@ -1,4 +1,7 @@
 # Navigation
+* [Wiki Home](https://github.com/johnisahamster/solitaire-engine/wiki/)
+* [Repos Main Page](https://github.com/johnisahamster/solitaire-engine)
+
 ## Models
 * [CardModel](https://github.com/johnisahamster/solitaire-engine/wiki/CardModel)
 * DeckModel
