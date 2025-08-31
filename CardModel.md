@@ -1,5 +1,3 @@
-# CardModel - Class
-
 Contains information and methods relating to card data.
 
 ## Definition
