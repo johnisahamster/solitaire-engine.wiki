@@ -1,6 +1,6 @@
 # Navigation
 ## Models
-* CardModel
+* [CardModel](https://github.com/johnisahamster/solitaire-engine/wiki/CardModel)
 * DeckModel
 
 ## Components
