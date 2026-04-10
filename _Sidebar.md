@@ -7,8 +7,8 @@
 * [DeckModel](https://github.com/johnisahamster/solitaire-engine/wiki/DeckModel)
 
 ## Components
-* Card
-* Railroad
+* [Card](https://github.com/johnisahamster/solitaire-engine/wiki/Card)
+* [Railroad](https://github.com/johnisahamster/solitaire-engine/wiki/Railroad)
 * Deck
 * Marker
 * Slots
