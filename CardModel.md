@@ -13,12 +13,16 @@ Contains information and methods relating to card data.
 | Interface | Description |
 |---|---|
 | getSuit() : CardSuit | Returns the card suit of the card model instance. |
+| getColour() : Colour | Returns the colour of the suit of the card model instance. |
 | getNumber() : CardNumber | Returns the card number of the card model instance. |
 | isFaceDown() : boolean | Returns whether the card is face-down. |
+| isMoving() : boolean | Returns whether the card is marked as "moving". This method is used for drag/drop functionality. |
 | getValue(aceHigh: boolean?, royalsTen: boolean?) : number | Returns a number value corresponding to the card number of the card model instance. The aceHigh and royalsTen parameters can be used to account for special game rules. "Ace High" means that ACE = 14. "Royals Ten" means that JACK, QUEEN, and KING = 10. By default, both rules are turned off. |
 | flip() : CardModel | Toggles whether the card model instance is face-down. Returns the card model instance. |
 | flipFaceDown() : CardModel | Sets the card model instance to be face-down. Returns the card model instance. |
 | flipFaceUp() : CardModel | Sets the card model instance to not be face-down. Returns the card model instance. |
+| startMoving() : CardModel | Marks the card as "moving". Returns the card model instance. This method is used for drag/drop functionality. |
+| stopMoving() : CardModel | Marks the card as "not moving". Returns the card model instance. This method is used for drag/drop functionality. |
 
 ## Enumerators
 ### CardSuit
@@ -44,7 +48,11 @@ Contains information and methods relating to card data.
 | JACK   | 11    |
 | QUEEN  | 12    |
 | KING   | 13    |
-
+### Colour
+| Member   | Value      |
+|----------|------------|
+| Red | 0 |
+| Black   | 1 |
 
 ## Examples
 
@@ -60,6 +68,8 @@ console.log(cardModel.getSuit(), cardModel.getNumber()); //Diamonds, 1
 console.log(cardModel.getSuit(), cardModel.getValue()); //Diamonds, 1
 console.log(cardModel.getSuit(), cardModel.getValue(true, false)); //Diamonds, 14
 console.log(cardModel.getSuit(), cardModel.getValue(true, true)); //Diamonds, 11
+
+console.log(cardModel.getColour()); //0
 
 //flip the card
 console.log(cardModel.isFaceDown()); //true
